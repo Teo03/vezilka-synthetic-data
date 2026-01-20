@@ -1,0 +1,6 @@
+networkx==3.6.1
+numpy==2.4.1
+openai==2.15.0
+pandas==2.3.3
+rdflib==7.5.0
+sdv==1.32.1
